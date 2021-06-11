@@ -15,7 +15,8 @@
 # Normal Function
 TWO = 2
 inc a = a + 1
-putStrLn (inc TWO)
+putStrLn (inc TWO) # function call is left-associative; `a b c d` should be grouped as `(((a b) c) d)`
+putStrLn $ inc TWO # you can use $ for the breaking the associativity
 
 # Prefix Operator Function
 prefix + a = ...
