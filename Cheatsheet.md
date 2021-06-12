@@ -28,3 +28,22 @@ a && b, a * b # syntax sugar for `infix && a b, infix * a b`
 postfix ? a = ...
 a? // syntax sugar for `postfix ? a`
 ```
+
+### Operator Cheatsheet Table
+
+Precedence changed by the first character of the operator.
+Top applied first, bottom applied last.
+
+- *, /, %
+- +, -
+- :
+- =, !
+- <, >
+- &
+- ^
+- |
+
+Associativity changed by the last character of the operator.
+Listed below should have right-associativity, and others have left-associativity.
+
+- :, $
