@@ -34,7 +34,8 @@ a? // syntax sugar for `postfix ? a`
 Precedence changed by the first character of the operator.
 Top applied first, bottom applied last.
 
-- *, /, %, $
+- $
+- *, /, %
 - +, -
 - :
 - =, !
