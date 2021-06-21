@@ -2,7 +2,7 @@
 
 Language Details
 
-- [CheatSheet](CheatSheet)
+- [Cheatsheet](Cheatsheet)
 
 Minecraft Extension
 
