@@ -8,3 +8,4 @@ Minecraft Extension
 
 - Plugin Commands
 - Events
+- Mivim (Vim for Minecraft)
