@@ -1,3 +1,10 @@
 [Home](Home)
 
-[CheatSheet](CheatSheet)
+Language Details
+
+- [CheatSheet](CheatSheet)
+
+Minecraft Extension
+
+- Plugin Commands
+- Events
